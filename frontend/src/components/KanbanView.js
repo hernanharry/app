@@ -96,7 +96,7 @@ const KanbanView = ({ tasks, users, selectedProject, onTaskCreated, onTaskUpdate
           {columns.map((column) => {
             const columnTasks = getTasksByStatus(column.id);
             return (
-              <Droppable key={column.id} droppableId={column.id}>
+              <Droppable key={column.id} droppableId={column.id} isDropDisabled={false}>
                 {(provided, snapshot) => (
                   <div
                     ref={provided.innerRef}

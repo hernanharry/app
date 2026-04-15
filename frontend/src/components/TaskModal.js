@@ -183,6 +183,7 @@ const TaskModal = ({ open, onClose, task, users, projectId, onTaskCreated, onTas
       <DialogContent className="max-w-4xl max-h-[90vh] overflow-y-auto" data-testid="task-modal">
         <DialogHeader>
           <DialogTitle>{task ? 'Editar Tarea' : 'Nueva Tarea'}</DialogTitle>
+          <p className="text-sm text-slate-500">Completa los campos para {task ? 'actualizar' : 'crear'} la tarea</p>
         </DialogHeader>
 
         <div className="grid lg:grid-cols-3 gap-6">
