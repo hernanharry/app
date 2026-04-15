@@ -1,0 +1,101 @@
+{
+  "theme": "Light",
+  "archetype": "Soft Utility (Minimalist CRM / App)",
+  "typography": {
+    "fonts": {
+      "heading": "Outfit",
+      "body": "Figtree"
+    },
+    "scale": {
+      "h1": "text-3xl sm:text-4xl font-semibold tracking-tight",
+      "h2": "text-xl sm:text-2xl font-semibold tracking-tight",
+      "h3": "text-lg sm:text-xl font-medium",
+      "h4": "text-base sm:text-lg font-medium",
+      "body": "text-sm text-slate-600 leading-relaxed",
+      "small": "text-xs tracking-wide text-slate-500 font-medium uppercase"
+    }
+  },
+  "colors": {
+    "background": "bg-slate-50",
+    "surface": "bg-white",
+    "primary": "bg-rose-500",
+    "primary_hover": "hover:bg-rose-600",
+    "text_primary": "text-slate-900",
+    "text_secondary": "text-slate-600",
+    "border": "border-slate-200",
+    "tags": {
+      "urgent": "bg-rose-100 text-rose-700",
+      "high": "bg-orange-100 text-orange-700",
+      "medium": "bg-amber-100 text-amber-700",
+      "low": "bg-emerald-100 text-emerald-700",
+      "status_done": "bg-emerald-100 text-emerald-700 border border-emerald-200",
+      "status_progress": "bg-blue-100 text-blue-700 border border-blue-200",
+      "status_todo": "bg-slate-100 text-slate-700 border border-slate-200"
+    }
+  },
+  "layout_and_spacing": {
+    "spacing_system": "Generous spacing. Use p-6 or p-8 for dashboard cards.",
+    "page_layout": "Flex layout: Sidebar on the left (w-64, hidden on mobile) + Main Content Area. Inside Main Area: Top Header (h-16, sticky, bg-white/70 backdrop-blur-md z-50) + flex-1 scrollable bg-slate-50 container.",
+    "dashboard_grid": "Control Room Grid pattern. grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6.",
+    "kanban_layout": "Horizontal flex container (overflow-x-auto, pb-4 gap-6). Columns are w-80 shrink-0 bg-slate-100/50 rounded-xl p-4. Tasks are bg-white rounded-lg shadow-sm border border-slate-200 p-4 mb-3 cursor-grab hover:shadow-md transition-shadow.",
+    "list_view_layout": "Dense data table layout using Shadcn Table. Wrap in a white card with subtle border.",
+    "timeline_layout": "Horizontal scrollable area displaying tasks plotted against dates. Use a clean grid background to denote days/weeks."
+  },
+  "components": {
+    "buttons": "rounded-md font-medium transition-colors. Primary: bg-rose-500 text-white hover:bg-rose-600 shadow-sm. Secondary: bg-white text-slate-700 border border-slate-200 hover:bg-slate-50.",
+    "cards": "bg-white rounded-xl border border-slate-200 shadow-[0_1px_3px_0_rgba(0,0,0,0.05)]",
+    "avatars": "rounded-full border-2 border-white object-cover aspect-square",
+    "task_modal": "Shadcn Dialog. Inside: 2-column layout (lg:grid-cols-3). Main col (span 2) for Title, Description, Comments. Right col (span 1) for Metadata (Assignee, Due Date, Project, Tags).",
+    "inputs": "Shadcn Input/Textarea. Focus ring must be rose-500 (focus-visible:ring-rose-500).",
+    "tabs": "Use Shadcn Tabs for toggling List, Board, Timeline, Dashboard. Restyle TabsList to bg-slate-100/80 p-1 rounded-lg, TabsTrigger data-[state=active]:bg-white data-[state=active]:shadow-sm."
+  },
+  "media": {
+    "image_urls": [
+      {
+        "url": "https://images.unsplash.com/photo-1680104072375-92c7fa04cd0e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdCUyMGZhY2V8ZW58MHx8fHwxNzc2MjcwOTE2fDA&ixlib=rb-4.1.0&q=85",
+        "category": "team_avatar",
+        "description": "Team member 1 (Assignee)"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1717068342175-c3a303a09f91?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdCUyMGZhY2V8ZW58MHx8fHwxNzc2MjcwOTE2fDA&ixlib=rb-4.1.0&q=85",
+        "category": "team_avatar",
+        "description": "Team member 2 (Assignee)"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1680104073282-8462cdf70b6a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdCUyMGZhY2V8ZW58MHx8fHwxNzc2MjcwOTE2fDA&ixlib=rb-4.1.0&q=85",
+        "category": "team_avatar",
+        "description": "Team member 3 (Assignee)"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1680104072720-ae824ef15c0e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdCUyMGZhY2V8ZW58MHx8fHwxNzc2MjcwOTE2fDA&ixlib=rb-4.1.0&q=85",
+        "category": "team_avatar",
+        "description": "Team member 4 (Assignee)"
+      },
+      {
+        "url": "https://images.pexels.com/photos/5308640/pexels-photo-5308640.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "category": "team_avatar",
+        "description": "Team member 5 (User Profile)"
+      }
+    ]
+  },
+  "icons": {
+    "library": "@phosphor-icons/react",
+    "installation_command": "yarn add @phosphor-icons/react",
+    "usage": "Use duotone or regular weights. Sizes: 20px for inline elements, 24px for sidebar navigation, 16px for card metadata."
+  },
+  "accessibility_and_testing": {
+    "test_attributes": "All interactive and key informational elements MUST include a data-testid attribute (e.g., data-testid='create-task-button').",
+    "contrast": "Ensure tag text vs background contrast is at least 4.5:1. Primary button white text on rose-500."
+  },
+  "instructions_to_main_agent": [
+    "Build a CRM/Project Management dashboard deeply inspired by Asana: Standard, intuitive, somewhat minimalist.",
+    "Add global imports for 'Outfit' and 'Figtree' fonts in index.css. Apply Outfit to headings and Figtree to body elements.",
+    "Implement 4 views inside the main content area, toggleable via Shadcn Tabs: Dashboard (Stats/Charts), List (Shadcn Table of tasks), Board (Kanban columns), and Timeline.",
+    "The Kanban board MUST support drag-and-drop visuals. Use columns for Todo, In Progress, Review, and Done. Task cards should display Title, subtle tags, due date, and small assignee avatars.",
+    "Build a persistent Sidebar navigation with links to Home, My Tasks, Projects, and Team. Include a User Profile popover at the bottom.",
+    "Implement a robust 'Create Task' modal (Shadcn Dialog) with form inputs: Task Title, Description, Status, Priority, Due Date (DatePicker), and Assignee.",
+    "Integrate Shadcn Chart components in the Dashboard tab for task completion analytics.",
+    "Update tailwind.config.js to include the custom fonts and override standard primary colors to a rose/coral palette to match the Asana-like vibe.",
+    "Ensure hover states and micro-interactions on all cards and rows. Task cards should slightly translate up (-translate-y-0.5) on hover."
+  ]
+}
