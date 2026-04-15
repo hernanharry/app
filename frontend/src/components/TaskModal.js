@@ -135,7 +135,7 @@ const TaskModal = ({ open, onClose, task, users, projectId, onTaskCreated, onTas
       if (task) {
         const { data } = await axios.patch(
           `${API}/tasks/${task.id}`,
-          { title, description, status, priority, assigned_to: assignedTo || null, due_date: dueDate || null, tags },
+          { title, description, status, priority, assigned_to: (assignedTo && assignedTo !== 'none') ? assignedTo : null, due_date: dueDate || null, tags },
           { withCredentials: true }
         );
         toast.success('Tarea actualizada');
@@ -149,7 +149,7 @@ const TaskModal = ({ open, onClose, task, users, projectId, onTaskCreated, onTas
             project_id: projectId,
             status,
             priority,
-            assigned_to: assignedTo || null,
+            assigned_to: (assignedTo && assignedTo !== 'none') ? assignedTo : null,
             due_date: dueDate || null,
             tags,
           },
@@ -290,7 +290,7 @@ const TaskModal = ({ open, onClose, task, users, projectId, onTaskCreated, onTas
                   <SelectValue placeholder="Seleccionar usuario" />
                 </SelectTrigger>
                 <SelectContent>
-                  <SelectItem value="">Sin asignar</SelectItem>
+                  <SelectItem value="none">Sin asignar</SelectItem>
                   {users.map((user) => (
                     <SelectItem key={user.id} value={user.id}>
                       {user.name}

@@ -440,8 +440,9 @@ async def upload_attachment(task_id: str, file: UploadFile = File(...), current_
     data = await file.read()
     result = put_object(path, data, file.content_type or "application/octet-stream")
     
+    file_id = str(uuid.uuid4())
     file_doc = {
-        "id": str(uuid.uuid4()),
+        "id": file_id,
         "storage_path": result["path"],
         "original_filename": file.filename,
         "content_type": file.content_type,
@@ -456,14 +457,22 @@ async def upload_attachment(task_id: str, file: UploadFile = File(...), current_
     await db.tasks.update_one(
         {"id": task_id},
         {"$push": {"attachments": {
-            "id": file_doc["id"],
+            "id": file_id,
             "filename": file.filename,
             "size": result["size"],
             "path": result["path"]
         }}}
     )
     
-    return file_doc
+    return {
+        "id": file_id,
+        "storage_path": result["path"],
+        "original_filename": file.filename,
+        "content_type": file.content_type,
+        "size": result["size"],
+        "task_id": task_id,
+        "created_at": file_doc["created_at"]
+    }
 
 @api_router.get("/files/{file_id}/download")
 async def download_file(
